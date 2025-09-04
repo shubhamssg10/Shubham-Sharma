@@ -48,7 +48,7 @@ Passionate about turning raw data into meaningful insights and impactful project
 ---
 
 ## 📂 Featured Projects  
-- [🏠 House Price Prediction](https://github.com/your-username/house-price-prediction)  
+- [🏠 House Price Prediction](https://github.com/shubhamssg10/housing-price-prediction)
 - [🌦️ Weather Data Pipeline](https://github.com/your-username/weather-data-pipeline)  
 - [📈 Customer Churn Prediction](https://github.com/your-username/customer-churn)  
 

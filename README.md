@@ -49,7 +49,7 @@ Passionate about turning raw data into meaningful insights and impactful project
 
 ## 📂 Featured Projects  
 - [🏠 House Price Prediction](https://github.com/shubhamssg10/housing-price-prediction) 
-- [📈 Data Engineering ETL ](https://github.com/your-username/customer-churn)  
+- [📈 Data Engineering ETL ](https://github.com/shubhamssg10/osha-etl-pipeline)
 
 ---
 

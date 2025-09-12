@@ -54,10 +54,6 @@ Passionate about turning raw data into meaningful insights and impactful project
 
 ---
 
-## 📊 GitHub Stats  
-![Shubham's GitHub stats](https://github-readme-stats.vercel.app/api?username=shubhamssg10&show_icons=true&theme=radical)  
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamssg10&layout=compact&theme=radical)
   
 
 ![Profile Views](https://komarev.com/ghpvc/?username=shubhamssg10&color=blue)  
